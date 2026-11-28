@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.28.20",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v2026.11.28.20/geosketch-update-2026.11.28.20.zip",
-  "sha256": "a7db3afe9b8ad2b39d009d474d543fe84983e5ceb02a4ea2c71e2a4300dec44c",
-  "notes": "2026-11-28 构建",
-  "sig": "dhSXmozE8kO+ezbkMwCN3xCYzfqTTK5GgU2n+IMbCdDreEVPvK5/1D55vshrtSAYGeSJfj2SkjCdAZDHNN1sDQ=="
+  "version": "2026.11.28.21",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v2026.11.28.21/geosketch-update-2026.11.28.21.zip",
+  "sha256": "5475de5da3cd203517e1db07e850f4487b160c0afb1d20fc37793ac42dcccc78",
+  "notes": “try2”
+  "sig": "tv6+OkBa0n7TaFOpBrovP1w48zvSMXP8vvt6GusQtqATp4NeUmxWT7+Zl+ZoaumdrgGM+h11dhuLI2nOYCxVAA=="
 }
