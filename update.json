@@ -1,15 +1,15 @@
 {
-  "version": "0.1.5",
-  "url": "https://aka.doubaocdn.com/s/RbduJZ2GUr",
-  "sha256": "23f7cb5abbfb818b0df3da0701aebbc0bb85da5981cc7bd6b4b1f49a2c43ea8e",
-  "notes": "修掉检查更新第一次必定报错重试：改为两圈自动重试",
+  "version": "0.1.6",
+  "url": "https://aka.doubaocdn.com/s/EbeUhARPuD",
+  "sha256": "29a554991ab7ec31afcd1163ba8b544a0e0620d14f12289f36402d0db3fd1154",
+  "notes": "帮助面板与更新弹窗区分页面版本和安装包版本",
   "mirrors": [
-    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.5/app-0.1.5.html"
+    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.6/app-0.1.6.html"
   ],
   "apk": {
-    "version": "0.1.5",
-    "url": "https://aka.doubaocdn.com/s/CxHl7A4AgQ",
-    "sha256": "c271261410cbbc5ac55f7caccbb03880923cf7cdec5e92b688898c8b209a22f3"
+    "version": "0.1.6",
+    "url": "https://aka.doubaocdn.com/s/OybJp7pn1P",
+    "sha256": "f52440953eb4c48cd724e6aa54a5a0f8983b7e5f46288c9373064c86fa6c1d4e"
   },
-  "sig": "jMFd+eJ7kaa9RHhEgHpnMzrakPUrcT7ry0Xy9kzUMGD0LfN49zHsLExnhkfW0C1jsUpYAZjLd1HrLoG5bmnTDg=="
+  "sig": "6pfv8jnCrsgQ8qCIdsGQlviAFCNzr/MYKQfsQwW+v0XZ1M0TBwpxo6sBdoJIKhekjSLdm3CdohJmuciOW4x/BA=="
 }
