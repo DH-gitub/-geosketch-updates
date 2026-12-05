@@ -1,21 +1,7 @@
 {
-  "version": "0.2.5",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.5/geosketch-update-0.2.5.zip",
-  "sha256": "8e6e67746b983896207ea0d8148ca3d51143e37d78858a231627c5dad5346719",
-  "notes": "1.优化了部分绘图\n2.优化了右上角UI\n3.优化了保存路径",
-  "sig": "uZiVu34pIeK81P3UOiSyoDIclG8mxAWUeLbBF2D/TSb0e2mRiZ9mE5fUCSUQqUJAS+MTXZj/zGHonGzI+hUqDg==",
-  "mirrors": [
-    "https://aka.doubaocdn.com/s/reImuqVAtf"
-  ],
-  "page": "https://aka.doubaocdn.com/s/s2YEw2ZKxK",
-  "apk": {
-    "version": "0.2.5",
-    "url": "https://aka.doubaocdn.com/s/HgZ1Uj5oUX",
-    "sha256": "ae82676ff86ca9c748788cca657c31a1b3e04256abf2b2e9588e604b8e659260"
-  },
-  "exe": {
-    "version": "0.2.5",
-    "url": "https://aka.doubaocdn.com/s/VY5U2zgUCb",
-    "sha256": "16d18794b741f03d2660f796545647c6cf0bd2cbe152e19434c1275625576839"
-  }
+  "version": "0.2.6",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.6/geosketch-update-0.2.6.zip",
+  "sha256": "f2ccfbdbd75c059f8913f138876f32327298f5f0e52ac424d5e16946366d6c53",
+  "notes": "1.源码模块化，便于维护",
+  "sig": "r/WTcn9jvLzKQWOIYnjfDG8NdbNLvLmVuppSABCkvsAL9ZDysu1yOBXV5+dzzwTSJzPQYw3+QyJvXL7H5IQcDw=="
 }
