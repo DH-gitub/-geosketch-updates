@@ -1,7 +1,15 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.1/geosketch-update-0.1.1.zip",
-  "sha256": "5d731648a7703b576b957a2866e3419f1a3317bd33f0838e9c54323d6a0d8ee9",
+  "version": "0.1.3",
+  "url": "https://aka.doubaocdn.com/s/qBVo57a3yk",
+  "sha256": "32708812a1e376dbd20e3eec21998de6cf7665203e8715af9ab0c2f1d4462488",
   "notes": "2026-12-05 构建",
-  "sig": "ZTvzjLTjBknxJtHp4OvXeBhI/JZJkY0C7tKKhdaZVKxX0NMcGpM2IF8jH7WUH+zHjICEyiNdHoqO3CFEVl2vDQ=="
+  "mirrors": [
+    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.3/app-0.1.3.html"
+  ],
+  "apk": {
+    "version": "0.1.3",
+    "url": "https://aka.doubaocdn.com/s/54MatBT56g",
+    "sha256": "80762ea15fb7fb2307b54219fb8d844e4531ffb5655a74c6e16f4e0aea1b6441"
+  },
+  "sig": "SsestkSZsgLpiSu6L+4DwO0zfTvHKjeBJE7dpzFns4okAQrgBTb0NReYYjeTNm7T176ghB7GkjfLOHRd0Fs5CQ=="
 }
