@@ -1,22 +1,17 @@
 {
-  "version": "0.1.9",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.9/geosketch-update-0.1.9.zip",
-  "sha256": "94248088df13be3dd113620e591e77eb473b3965dddd23b9fa6e593306e644a2",
-  "notes": "2026-12-06 构建",
-  "sig": "VQTHhighKM6f8vxLxK6lRKe/yVyWieKn6M5Dxy5IsK1nISdkbG4lR++H2Yva9N6juFKjjSmzqLlaGXrWuFFZCQ==",
+  "version": "0.2.0",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.0/geosketch-update-0.2.0.zip",
+  "sha256": "d1c3d6350d055326e4f1d83b185f769030e24f941d651a80047bdb7ccfb4ce45",
+  "notes": "反馈直发作者邮箱；删除账号体系；弹窗适配横屏",
+  "sig": "EP69aSxm3DuN7EY+DqMSnLTenNkxvlQVovfBvtSxYo4d36tRUn0lLe4RqQF53+Co00uGpxaosAONK7t5vIQuCA==",
   "mirrors": [
-    {
-      "url": "https://aka.doubaocdn.com/s/rRiBQkezGC",
-      "sha256": "94248088df13be3dd113620e591e77eb473b3965dddd23b9fa6e593306e644a2"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/Vl6QJYrSyz",
-      "sha256": "94248088df13be3dd113620e591e77eb473b3965dddd23b9fa6e593306e644a2"
-    }
+    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.0/geosketch-update-0.2.0.zip",
+    "https://aka.doubaocdn.com/s/bWth6ytP8e"
   ],
+  "page": "https://aka.doubaocdn.com/s/VpdLAAnTiz",
   "apk": {
-    "version": "0.1.9",
-    "url": "https://aka.doubaocdn.com/s/WKDQ2PPkR0",
-    "sha256": "d5df142544d94ae4ba476cb2b86ce80e57e388a8c7f743798486be4b38a9af31"
+    "version": "0.2.0",
+    "url": "https://aka.doubaocdn.com/s/kvbQEGzrBP",
+    "sha256": "77298520897b977ad47e892193a96832bceed2c5f11d141c49bc0cfbfc3600fb"
   }
 }
