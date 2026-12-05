@@ -1,21 +1,21 @@
 {
   "version": "0.2.3",
   "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.3/geosketch-update-0.2.3.zip",
-  "sha256": "2596c281fa2b20710ec8d63eee3c1a10eddd30a767146af8b2d17f94ca4571ba",
+  "sha256": "2fc4083252fba1860ccced4de4f8887c219376d0e70b77410cbab7abc2f3d9cc",
   "notes": "1.优化了部分绘图\n2.优化了右上角UI\n3.优化了保存路径",
-  "sig": "KvYPLWytebdRzGyadubkY0+VFuD++qzaFEfEAuYDK0NVXiV2HJLBAUI1A2HrlTnD2SltNIAl9o2QsIDtU4M2Cw==",
+  "sig": "Znt699KUh5q+QACgDhPhNO6ORv+0V2BvxHSb0WwmMuI32DaNlWAv+XCWP/wq69A+ABTKi+2ywDQ+qFdIPH5dCQ==",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/9W3IgoWJmV"
+    "https://aka.doubaocdn.com/s/d9d2RI0N1U"
   ],
-  "page": "https://aka.doubaocdn.com/s/Z1CDhUyTnT",
+  "page": "https://aka.doubaocdn.com/s/z6MBKBUZv4",
   "apk": {
     "version": "0.2.3",
-    "url": "https://aka.doubaocdn.com/s/kifrLBsRj5",
-    "sha256": "412f8a0f4239d95921a6bde173a69058766e6523e8bdcd5245251a899bf83c44"
+    "url": "https://aka.doubaocdn.com/s/HVk4LUzCQ9",
+    "sha256": "ad30220e2a5b48b14d4f690f8d47b5cdce4dd4b4839dd2662d253c87edfa36e2"
   },
   "exe": {
     "version": "0.2.3",
-    "url": "https://aka.doubaocdn.com/s/HZZMNI6rVK",
-    "sha256": "2dfc77161453a2a89788176386fa6c2181ce04e1eef98f7a26b834be122f4491"
+    "url": "https://aka.doubaocdn.com/s/dDDZWaWBVY",
+    "sha256": "70307662c9983d270bb51d24b4178a29994cdd2e60e0220cad637aee766510ab"
   }
 }
