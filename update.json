@@ -2,7 +2,7 @@
   "version": "0.2.2",
   "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.2/geosketch-update-0.2.2.zip",
   "sha256": "9334adb8ca2a56bbd55652978dbfeb7afc28f403cc17d50ec7108761ffa66451",
-  "notes": "反馈只留文字，可附一张 JPG/PNG 图片",
+  "notes": "",
   "sig": "fJb8vNCDPRULjyx2pOgB0YnGgsgSE+ehdHvHJQWTyEK2oCECGDwZgIE4HETqhiPsHMSkHRFx7kv13y3DVInzCg==",
   "mirrors": [
     "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.2/geosketch-update-0.2.2.zip",
