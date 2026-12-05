@@ -1,15 +1,15 @@
 {
-  "version": "0.1.3",
-  "url": "https://aka.doubaocdn.com/s/qBVo57a3yk",
-  "sha256": "32708812a1e376dbd20e3eec21998de6cf7665203e8715af9ab0c2f1d4462488",
-  "notes": "2026-12-05 构建",
+  "version": "0.1.4",
+  "url": "https://aka.doubaocdn.com/s/OadX4od566",
+  "sha256": "0e7f5851a004222e489fcc757a7a499c214f65e2c9ed62396a75d25440a33d0e",
+  "notes": "打开软件自动检查更新：有新版弹窗询问，无新版不打扰",
   "mirrors": [
-    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.3/app-0.1.3.html"
+    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.4/app-0.1.4.html"
   ],
   "apk": {
-    "version": "0.1.3",
-    "url": "https://aka.doubaocdn.com/s/54MatBT56g",
-    "sha256": "80762ea15fb7fb2307b54219fb8d844e4531ffb5655a74c6e16f4e0aea1b6441"
+    "version": "0.1.4",
+    "url": "https://aka.doubaocdn.com/s/sQQfZ8ZEVQ",
+    "sha256": "20c953e5e5d6bde2a5da1bc5c0c60f75f6dfe586ee7bb5adcc1aad6433d2f9e6"
   },
-  "sig": "SsestkSZsgLpiSu6L+4DwO0zfTvHKjeBJE7dpzFns4okAQrgBTb0NReYYjeTNm7T176ghB7GkjfLOHRd0Fs5CQ=="
+  "sig": "1YjT05tS4qLsENiPPEv+DFmOSiTmpzZtwvtF5uZlE1I3cR3P03AUqleomqrLH9vf/9f4R155XWQb/kXbdF0qCA=="
 }
