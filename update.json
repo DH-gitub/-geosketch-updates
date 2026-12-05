@@ -1,15 +1,22 @@
 {
-  "version": "0.1.7",
-  "url": "https://aka.doubaocdn.com/s/tWYDjJ4ksQ",
-  "sha256": "60196f7f38a1ab6240db17bdb4407bfc1d66fa14453eb27978274673d548bf62",
-  "notes": "更新时可一键在应用内安装新版安装包，让系统里的版本号与页面一致",
+  "version": "0.1.9",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.9/geosketch-update-0.1.9.zip",
+  "sha256": "94248088df13be3dd113620e591e77eb473b3965dddd23b9fa6e593306e644a2",
+  "notes": "2026-12-06 构建",
+  "sig": "VQTHhighKM6f8vxLxK6lRKe/yVyWieKn6M5Dxy5IsK1nISdkbG4lR++H2Yva9N6juFKjjSmzqLlaGXrWuFFZCQ==",
   "mirrors": [
-    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.1.7/app-0.1.7.html"
+    {
+      "url": "https://aka.doubaocdn.com/s/rRiBQkezGC",
+      "sha256": "94248088df13be3dd113620e591e77eb473b3965dddd23b9fa6e593306e644a2"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/Vl6QJYrSyz",
+      "sha256": "94248088df13be3dd113620e591e77eb473b3965dddd23b9fa6e593306e644a2"
+    }
   ],
   "apk": {
-    "version": "0.1.7",
-    "url": "https://aka.doubaocdn.com/s/fx18JfHTFB",
-    "sha256": "2e50c2ab7e4963d188dd78b4c12e29ddd018e799b97f1e5483312fdf8279d23f"
-  },
-  "sig": "WYXXCZBZ+wAUXTuYtNDhrlxfdyI//h7t5XdTx7MKXqIj7QRNhwWT9VGc7BdGkm+C2Qi9miC9E6lwLVN343ukAg=="
+    "version": "0.1.9",
+    "url": "https://aka.doubaocdn.com/s/WKDQ2PPkR0",
+    "sha256": "d5df142544d94ae4ba476cb2b86ce80e57e388a8c7f743798486be4b38a9af31"
+  }
 }
