@@ -1,17 +1,21 @@
 {
-  "version": "0.2.2",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.2/geosketch-update-0.2.2.zip",
-  "sha256": "9334adb8ca2a56bbd55652978dbfeb7afc28f403cc17d50ec7108761ffa66451",
-  "notes": "",
-  "sig": "fJb8vNCDPRULjyx2pOgB0YnGgsgSE+ehdHvHJQWTyEK2oCECGDwZgIE4HETqhiPsHMSkHRFx7kv13y3DVInzCg==",
+  "version": "0.2.3",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.3/geosketch-update-0.2.3.zip",
+  "sha256": "2596c281fa2b20710ec8d63eee3c1a10eddd30a767146af8b2d17f94ca4571ba",
+  "notes": "1.优化了部分绘图\n2.优化了右上角UI\n3.优化了保存路径",
+  "sig": "KvYPLWytebdRzGyadubkY0+VFuD++qzaFEfEAuYDK0NVXiV2HJLBAUI1A2HrlTnD2SltNIAl9o2QsIDtU4M2Cw==",
   "mirrors": [
-    "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.2/geosketch-update-0.2.2.zip",
-    "https://aka.doubaocdn.com/s/a7qHYry13z"
+    "https://aka.doubaocdn.com/s/9W3IgoWJmV"
   ],
-  "page": "https://aka.doubaocdn.com/s/aHMIHXzM3X",
+  "page": "https://aka.doubaocdn.com/s/Z1CDhUyTnT",
   "apk": {
-    "version": "0.2.2",
-    "url": "https://aka.doubaocdn.com/s/mKD12k3Q7c",
-    "sha256": "db8780e108a5073cef465b4f0c3f4a611f24ab5b02c9b1d05fddce4d212ce67b"
+    "version": "0.2.3",
+    "url": "https://aka.doubaocdn.com/s/kifrLBsRj5",
+    "sha256": "412f8a0f4239d95921a6bde173a69058766e6523e8bdcd5245251a899bf83c44"
+  },
+  "exe": {
+    "version": "0.2.3",
+    "url": "https://aka.doubaocdn.com/s/HZZMNI6rVK",
+    "sha256": "2dfc77161453a2a89788176386fa6c2181ce04e1eef98f7a26b834be122f4491"
   }
 }
