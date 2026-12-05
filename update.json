@@ -1,21 +1,21 @@
 {
-  "version": "0.2.4",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.4/geosketch-update-0.2.4.zip",
-  "sha256": "7f2b73e6d37ee4b7990278c979fa886fe9d61339bd77d884ace72a15aa44ee5b",
+  "version": "0.2.5",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.5/geosketch-update-0.2.5.zip",
+  "sha256": "02fe1bda1a34f56bc57ff045770d3fb22b6181602a6dd0a6b5b1162beb9d2930",
   "notes": "1.优化了部分绘图\n2.优化了右上角UI\n3.优化了保存路径",
-  "sig": "SYh2oHfZ9DW+EczY4sma6aQ7sU54DrcWBWbhlQCMsjzAmzYD0pN6CtbytMMKd/gEscpR87OXzkKk3Rw2GLXLAA==",
+  "sig": "vAhsgYXPaqzKvUVZRMXcDtYuaxPSmH1t/QWCeuFYpub4A02BeeZxFcMaCCjR2xi1bof0pgXRwyVAHUsjejVTAA==",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/GAfY5Ib1VA"
+    "https://aka.doubaocdn.com/s/reImuqVAtf"
   ],
-  "page": "https://aka.doubaocdn.com/s/0yGqguUWtR",
+  "page": "https://aka.doubaocdn.com/s/s2YEw2ZKxK",
   "apk": {
-    "version": "0.2.4",
-    "url": "https://aka.doubaocdn.com/s/ilKTDBZOic",
-    "sha256": "eaa7e94dbd192c92f88f64ed97ea01287b41e9a333a3385087c47e0ddd558b3e"
+    "version": "0.2.5",
+    "url": "https://aka.doubaocdn.com/s/HgZ1Uj5oUX",
+    "sha256": "1db445efc4f8dfdcdb230aa9e36acce5eb7c325b5d9a7c1ae4cf54204d496697"
   },
   "exe": {
-    "version": "0.2.4",
-    "url": "https://aka.doubaocdn.com/s/XBLuzyBD0Z",
-    "sha256": "10c5e88bf8161f95a21348ea074fb40c45e1831e75c2576fda48352aacdeacab"
+    "version": "0.2.5",
+    "url": "https://aka.doubaocdn.com/s/VY5U2zgUCb",
+    "sha256": "3b348b5de44cf62c5198d58edd4c903e9729e05e66ca259c4b8959962b3d3a93"
   }
 }
