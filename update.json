@@ -1,27 +1,18 @@
 {
-  "version": "0.2.9",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.9/geosketch-update-0.2.9.zip",
-  "sha256": "8f47d1feb5788dcfc477b87b4e4cca5527bd383bacd6deb42aa9e532ceea20fa",
-  "notes": "更新优化。本次更新安成后还要再次点击更新。",
-  "sig": "NGZnhinEzSw/HNIo+9+hoafwpRMzPQoJlwquhi/TFtEgTqmZFydC5yfPE/1f7hlCG6f9kLVeEe8grBacC+ncBQ==",
-  "exe": {
-    "version": "0.2.9",
-    "url": "https://aka.doubaocdn.com/s/18kRXN7Qnh",
-    "sha256": "384b79eca3c03c55df68c361ddc31ca7cdc70c03f40c029d967c60165a507c20",
-    "sig": "uCKixQsYbqW6jnRHmxT1ft9FYmRZrCHI0sO+3pvw4ctn8Q8ajlMRv1z3mQJlUhZhAH+jOkZCV2fD2ji5NIXnCQ=="
-  },
-  "mirrors": [
-    "https://aka.doubaocdn.com/s/TPQa7wGOLQ"
-  ],
-  "page": "https://aka.doubaocdn.com/s/ITU25Naqfy",
+  "version": "0.2.10",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/geosketch-update-0.2.10.zip",
+  "sha256": "81a2ece192b232b7068a5c5effac3ae3a9af888687dfc2a5703f4f8c62f224cc",
+  "notes": "针对 Android 系统不支持 mp4 文件导出进行兼容。\n对导入文件逻辑进行了优化。\n优化了 UI 界面。",
+  "sig": "+ZC6JKQUH4WakeqmnlPl9xWAI82tMXTzH3K1QyMMxnXIBVuH70tpcM4VQk0mxoDyIsUBj3hg2qPreOR3dtDUAg==",
   "apk": {
-    "version": "0.2.9",
-    "url": "https://aka.doubaocdn.com/s/Qtfbsed0hk",
-    "sha256": "efcca9e5390278d084a2d17b5dcd941249b38dacff8c02ae2e12fdbdda352ff8"
+    "version": "0.2.10",
+    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/GeoSketch-0.2.10.apk",
+    "sha256": "102e041a02e82e25c70303e790848849ce9e10fd6876c40d6bf34b822e15c81f"
   },
-  "setup": {
-    "version": "0.2.9",
-    "url": "https://aka.doubaocdn.com/s/Zun4biJbUq",
-    "sha256": "1103685d774a573484d2a07e45b143198b4d50fed114d05990e5abe16f74ca5c"
+  "page": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/geosketch-0.2.10.html",
+  "exe": {
+    "version": "0.2.10",
+    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/GeoSketch-0.2.10.exe",
+    "sha256": "ddcf5d186915274f7183f943d624c150b4a283e853648cda3fda1313643a5802"
   }
 }
