@@ -1,18 +1,18 @@
 {
-  "version": "0.2.10",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/geosketch-update-0.2.10.zip",
-  "sha256": "81a2ece192b232b7068a5c5effac3ae3a9af888687dfc2a5703f4f8c62f224cc",
-  "notes": "针对 Android 系统不支持 mp4 文件导出进行兼容。\n对导入文件逻辑进行了优化。\n优化了 UI 界面。",
-  "sig": "+ZC6JKQUH4WakeqmnlPl9xWAI82tMXTzH3K1QyMMxnXIBVuH70tpcM4VQk0mxoDyIsUBj3hg2qPreOR3dtDUAg==",
+  "version": "0.2.11",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.11/geosketch-update-0.2.11.zip",
+  "sha256": "07f7a9b52448cf8893596ed26d2f402d6b3c13dd010b5f5bea51a9f9e43c8b4d",
+  "notes": "修复性更新",
+  "sig": "qgpxumCm1okDS+6tZ10nRUladP2dKV1ALLYxO1qzA4NueWV6q+SD8UL8yz7xdbvEadbcEDIr/7Fiudq8R7kfAg==",
   "apk": {
-    "version": "0.2.10",
-    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/GeoSketch-0.2.10.apk",
-    "sha256": "102e041a02e82e25c70303e790848849ce9e10fd6876c40d6bf34b822e15c81f"
+    "version": "0.2.11",
+    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.11/GeoSketch-0.2.11.apk",
+    "sha256": "ff0e77869952f80c785926a78e63d0a59b758d877cdd2e55df5d963d0850efe6"
   },
-  "page": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/geosketch-0.2.10.html",
+  "page": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.11/geosketch-0.2.11.html",
   "exe": {
-    "version": "0.2.10",
-    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.10/GeoSketch-0.2.10.exe",
-    "sha256": "ddcf5d186915274f7183f943d624c150b4a283e853648cda3fda1313643a5802"
+    "version": "0.2.11",
+    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.11/GeoSketch-0.2.11.exe",
+    "sha256": "b6168ba481249ea85899fa8ea6b7a60252ccfb85c252649e35adbe52e23dc9d8"
   }
 }
