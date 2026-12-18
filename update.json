@@ -1,18 +1,18 @@
 {
-  "version": "0.2.12",
-  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.12/geosketch-update-0.2.12.zip",
-  "sha256": "8300d90a1aab8f67b427f40bfc6521776242d5f169b69919121904d1f42e7f63",
-  "notes": "修复性更新",
-  "sig": "QXkeORBWlDjbMNODVYKnwR9O7uAUAegleYmjFKvdc1NQ1M+bWTVEAfAggBD/bM25E0naDIwrNLDuRjkG7UmLAw==",
+  "version": "0.2.13",
+  "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.13/geosketch-update-0.2.13.zip",
+  "sha256": "2cd36ec2ba34c05a653a1103cc296a5ed4d83223baeb89feb2536ea564427a30",
+  "notes": "1.优化UI\n2.修复",
+  "sig": "e+Odp0BsGZsyeYjEwluoagI/LAgkBSna/x9gJUr1gIm48GiPqEU9MKBumS3Dsc16XepI8ZO/q52DcM4DLd82Cw==",
   "apk": {
-    "version": "0.2.12",
-    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.12/GeoSketch-0.2.12.apk",
-    "sha256": "b069d08e3cd2a76a77b18774d9c61d2fdc49f2cb67f3e8bcacda3ecceeb837b7"
+    "version": "0.2.13",
+    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.13/GeoSketch-0.2.13.apk",
+    "sha256": "920028ab2f78b19a28a820d2c5f57426c065e1c77de9dbb12c1206996c07b168"
   },
-  "page": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.12/geosketch-0.2.12.html",
+  "page": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.13/geosketch-0.2.13.html",
   "exe": {
-    "version": "0.2.12",
-    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.12/GeoSketch-0.2.12.exe",
-    "sha256": "e7abb641b7381f1d92925d8708dfc4ceba0d616f2162eec7348fc0f46709afd1"
+    "version": "0.2.13",
+    "url": "https://github.com/DH-gitub/-geosketch-updates/releases/download/v0.2.13/GeoSketch-0.2.13.exe",
+    "sha256": "82b7f83d06678fb9c83f8fffed6c08dfedbe561f71df1cab6c984285f7e131d7"
   }
 }
